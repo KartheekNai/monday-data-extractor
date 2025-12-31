@@ -1,0 +1,3934 @@
+===== Run started: Tue Dec  2 06:15:57 UTC 2025 =====
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 1 items
+
+✅ Inserted 1 discarded items into MongoDB
+
+🎉 Discard refresh completed successfully!
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 4 items
+🧹 Deleted 4 old NON-DONE items
+🔄 Inserted 4 refreshed NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 3 items
+🧹 Deleted 2 old NON-DONE items
+🔄 Inserted 1 refreshed NON-DONE items
+📸 Added 1 NEW Done snapshot records
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 449 items
+✅ Inserted 449 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+
+🚀 Processing Board: RCA
+🧹 Cleaned 0 old items from MongoDB (RCA)
+📦 Page 1: 8 items
+✅ Inserted 4 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 6 items
+✅ Inserted 3 fresh items for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 3 items
+⚠️ No items found for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 2 old items from MongoDB (Flight Test)
+📦 Page 1: 3 items
+✅ Inserted 3 fresh items for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 21 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 70 items
+✅ Inserted 21 fresh items for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 0 old items from MongoDB (Inward QC)
+📦 Page 1: 116 items
+✅ Inserted 73 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+
+🚀 Processing Board: RCA
+📦 Page 1: 8 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 6 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 3 items
+⚠️ No new unique items for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 3 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 116 items
+✅ Inserted 43 items into MongoDB for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 70 items
+✅ Inserted 1 items into MongoDB for Handover to Inventory
+
+🎉 All boards processed successfully!
+===== Run finished: Tue Dec  2 06:17:16 UTC 2025 =====
+===== Run started: Tue Dec  2 06:30:52 UTC 2025 =====
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 1 items
+
+✅ Inserted 1 discarded items into MongoDB
+
+🎉 Discard refresh completed successfully!
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 4 items
+🧹 Deleted 4 old NON-DONE items
+🔄 Inserted 4 refreshed NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 3 items
+🧹 Deleted 1 old NON-DONE items
+🔄 Inserted 1 refreshed NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 449 items
+✅ Inserted 0 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+
+🚀 Processing Board: RCA
+🧹 Cleaned 0 old items from MongoDB (RCA)
+📦 Page 1: 8 items
+✅ Inserted 4 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 6 items
+✅ Inserted 3 fresh items for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 3 items
+⚠️ No items found for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 2 old items from MongoDB (Flight Test)
+📦 Page 1: 3 items
+✅ Inserted 3 fresh items for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 21 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 70 items
+✅ Inserted 21 fresh items for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 0 old items from MongoDB (Inward QC)
+📦 Page 1: 116 items
+✅ Inserted 73 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+
+🚀 Processing Board: RCA
+📦 Page 1: 8 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 6 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 3 items
+⚠️ No new unique items for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 3 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 116 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 70 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+===== Run finished: Tue Dec  2 06:32:10 UTC 2025 =====
+===== Run started: Tue Dec  2 07:01:29 UTC 2025 =====
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 1 items
+
+✅ Inserted 1 discarded items into MongoDB
+
+🎉 Discard refresh completed successfully!
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 4 items
+🧹 Deleted 0 old NON-DONE items
+🔄 Inserted 4 refreshed NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 3 items
+🧹 Deleted 0 old NON-DONE items
+🔄 Inserted 1 refreshed NON-DONE items
+📸 Added 2 NEW Done snapshot records
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 449 items
+✅ Inserted 449 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+
+🚀 Processing Board: RCA
+🧹 Cleaned 0 old items from MongoDB (RCA)
+📦 Page 1: 8 items
+✅ Inserted 4 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 6 items
+✅ Inserted 3 fresh items for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 3 items
+⚠️ No items found for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 0 old items from MongoDB (Flight Test)
+📦 Page 1: 3 items
+✅ Inserted 3 fresh items for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 0 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 70 items
+✅ Inserted 21 fresh items for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 0 old items from MongoDB (Inward QC)
+📦 Page 1: 116 items
+✅ Inserted 73 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+
+🚀 Processing Board: RCA
+📦 Page 1: 8 items
+✅ Inserted 4 items into MongoDB for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 6 items
+✅ Inserted 3 items into MongoDB for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 3 items
+✅ Inserted 3 items into MongoDB for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 3 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 116 items
+✅ Inserted 43 items into MongoDB for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 70 items
+✅ Inserted 49 items into MongoDB for Handover to Inventory
+
+🎉 All boards processed successfully!
+===== Run started: Tue Dec  2 07:03:53 UTC 2025 =====
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 1 items
+
+✅ Inserted 1 discarded items into MongoDB
+
+🎉 Discard refresh completed successfully!
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 4 items
+🧹 Deleted 4 old NON-DONE items
+🔄 Inserted 4 refreshed NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 3 items
+🧹 Deleted 1 old NON-DONE items
+🔄 Inserted 1 refreshed NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 449 items
+✅ Inserted 0 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+
+🚀 Processing Board: RCA
+🧹 Cleaned 0 old items from MongoDB (RCA)
+📦 Page 1: 8 items
+✅ Inserted 4 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 6 items
+✅ Inserted 3 fresh items for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 3 items
+⚠️ No items found for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 2 old items from MongoDB (Flight Test)
+📦 Page 1: 3 items
+✅ Inserted 3 fresh items for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 21 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 70 items
+✅ Inserted 21 fresh items for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 0 old items from MongoDB (Inward QC)
+📦 Page 1: 116 items
+✅ Inserted 73 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+
+🚀 Processing Board: RCA
+📦 Page 1: 8 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 6 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 3 items
+⚠️ No new unique items for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 3 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 116 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 70 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+===== Run started: Tue Dec  2 07:06:40 UTC 2025 =====
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 1 items
+
+✅ Inserted 1 discarded items into MongoDB
+
+🎉 Discard refresh completed successfully!
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 4 items
+🧹 Deleted 4 old NON-DONE items
+🔄 Inserted 4 refreshed NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 3 items
+🧹 Deleted 1 old NON-DONE items
+🔄 Inserted 1 refreshed NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 449 items
+✅ Inserted 0 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+
+🚀 Processing Board: RCA
+🧹 Cleaned 0 old items from MongoDB (RCA)
+📦 Page 1: 8 items
+✅ Inserted 4 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 6 items
+✅ Inserted 3 fresh items for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 3 items
+⚠️ No items found for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 2 old items from MongoDB (Flight Test)
+📦 Page 1: 3 items
+✅ Inserted 3 fresh items for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 21 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 70 items
+✅ Inserted 21 fresh items for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 0 old items from MongoDB (Inward QC)
+📦 Page 1: 116 items
+✅ Inserted 73 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+
+🚀 Processing Board: RCA
+📦 Page 1: 8 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 6 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 3 items
+⚠️ No new unique items for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 3 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 116 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 70 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+===== Run started: Tue Dec  2 07:14:01 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 1 items
+
+✅ Inserted 1 discarded items into MongoDB
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 4 items
+🧹 Deleted 4 old NON-DONE items
+🔄 Inserted 4 refreshed NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 3 items
+🧹 Deleted 1 old NON-DONE items
+🔄 Inserted 1 refreshed NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 449 items
+✅ Inserted 0 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 0 old items from MongoDB (RCA)
+📦 Page 1: 8 items
+✅ Inserted 4 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 6 items
+✅ Inserted 3 fresh items for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 3 items
+⚠️ No items found for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 2 old items from MongoDB (Flight Test)
+📦 Page 1: 3 items
+✅ Inserted 3 fresh items for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 21 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 70 items
+✅ Inserted 21 fresh items for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 0 old items from MongoDB (Inward QC)
+📦 Page 1: 116 items
+✅ Inserted 73 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+🎉 All scripts completed successfully!
+===== Run Ended: Tue Dec  2 07:14:55 UTC 2025 =====
+
+===== Run started: Tue Dec  2 13:00:01 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 1 items
+
+✅ Inserted 1 discarded items into MongoDB
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 4 items
+🧹 Deleted 4 old NON-DONE items
+🔄 Inserted 4 refreshed NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 3 items
+🧹 Deleted 1 old NON-DONE items
+🔄 Inserted 1 refreshed NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 449 items
+✅ Inserted 0 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 0 old items from MongoDB (RCA)
+📦 Page 1: 8 items
+✅ Inserted 4 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 6 items
+✅ Inserted 2 fresh items for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 4 items
+✅ Inserted 1 fresh items for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 2 old items from MongoDB (Flight Test)
+📦 Page 1: 3 items
+✅ Inserted 3 fresh items for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 21 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 70 items
+✅ Inserted 21 fresh items for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 0 old items from MongoDB (Inward QC)
+📦 Page 1: 116 items
+✅ Inserted 73 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+🎉 All scripts completed successfully!
+===== Run Ended: Tue Dec  2 13:01:02 UTC 2025 =====
+
+===== Run Started: Wed Dec  3 01:00:01 UTC 2025 =====
+▶ Running: all_boards.py
+✅ SUCCESS: all_boards.py
+🎉 All scripts completed successfully!
+===== Run Ended: Wed Dec  3 01:02:10 UTC 2025 =====
+
+===== Run Started: Wed Dec  3 05:44:07 UTC 2025 =====
+▶ Running: all_boards.py
+✅ SUCCESS: all_boards.py
+🎉 All scripts completed successfully!
+===== Run Ended: Wed Dec  3 05:46:12 UTC 2025 =====
+
+===== Run Started: Wed Dec  3 06:10:02 UTC 2025 =====
+▶ Running: all_boards.py
+✅ SUCCESS: all_boards.py
+🎉 All scripts completed successfully!
+===== Run Ended: Wed Dec  3 06:12:17 UTC 2025 =====
+
+===== Run Started: Wed Dec  3 06:25:01 UTC 2025 =====
+▶ Running: all_boards.py
+✅ SUCCESS: all_boards.py
+🎉 All scripts completed successfully!
+===== Run Ended: Wed Dec  3 06:27:08 UTC 2025 =====
+
+===== Run started: Wed Dec  3 13:00:02 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 1 items
+
+✅ Inserted 1 discarded items into MongoDB
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 4 items
+🧹 Deleted 4 old NON-DONE items
+🔄 Inserted 4 refreshed NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 4 items
+🧹 Deleted 1 old NON-DONE items
+🔄 Inserted 2 refreshed NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 449 items
+✅ Inserted 449 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 0 old items from MongoDB (RCA)
+📦 Page 1: 9 items
+✅ Inserted 5 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 6 items
+✅ Inserted 2 fresh items for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 5 items
+✅ Inserted 1 fresh items for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 2 old items from MongoDB (Flight Test)
+📦 Page 1: 4 items
+✅ Inserted 4 fresh items for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 21 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 70 items
+✅ Inserted 21 fresh items for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 0 old items from MongoDB (Inward QC)
+📦 Page 1: 116 items
+✅ Inserted 73 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+🎉 All scripts completed successfully!
+===== Run Ended: Wed Dec  3 13:01:00 UTC 2025 =====
+
+===== Run Started: Thu Dec  4 01:00:01 UTC 2025 =====
+▶ Running: all_boards.py
+✅ SUCCESS: all_boards.py
+🎉 All scripts completed successfully!
+===== Run Ended: Thu Dec  4 01:02:30 UTC 2025 =====
+
+===== Run started: Thu Dec  4 07:20:12 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 4 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 0 items
+🧹 Deleted 2 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 0 items
+✅ Inserted 0 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 0 old items from MongoDB (RCA)
+📦 Page 1: 0 items
+⚠️ No items found for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 0 items
+⚠️ No items found for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 0 items
+⚠️ No items found for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 3 old items from MongoDB (Flight Test)
+📦 Page 1: 0 items
+⚠️ No items found for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 21 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 0 items
+⚠️ No items found for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 0 old items from MongoDB (Inward QC)
+📦 Page 1: 0 items
+⚠️ No items found for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+🎉 All scripts completed successfully!
+===== Run Ended: Thu Dec  4 07:20:56 UTC 2025 =====
+
+===== Run started: Thu Dec  4 07:23:24 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 0 items
+✅ Inserted 0 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 0 old items from MongoDB (RCA)
+📦 Page 1: 0 items
+⚠️ No items found for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 0 items
+⚠️ No items found for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 0 items
+⚠️ No items found for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 0 old items from MongoDB (Flight Test)
+📦 Page 1: 0 items
+⚠️ No items found for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 0 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 0 items
+⚠️ No items found for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 0 old items from MongoDB (Inward QC)
+📦 Page 1: 0 items
+⚠️ No items found for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+🎉 All scripts completed successfully!
+===== Run Ended: Thu Dec  4 07:24:09 UTC 2025 =====
+
+===== Run Started: Thu Dec  4 07:24:38 UTC 2025 =====
+▶ Running: all_boards.py
+✅ SUCCESS: all_boards.py
+🎉 All scripts completed successfully!
+===== Run Ended: Thu Dec  4 07:27:15 UTC 2025 =====
+
+===== Run Started: Thu Dec  4 07:35:42 UTC 2025 =====
+▶ Running: all_boards.py
+✅ SUCCESS: all_boards.py
+🎉 All scripts completed successfully!
+===== Run Ended: Thu Dec  4 07:38:18 UTC 2025 =====
+
+===== Run Started: Thu Dec  4 07:41:42 UTC 2025 =====
+▶ Running: all_boards.py
+
+🔵 Boards to process:
+['RCA', 'Maintenance', 'Ground Test', 'Flight Test', 'Handover to Inventory', 'Inward QC', 'Inventory Management', 'Inventory request', 'Logistic In', 'Discarded Items']
+UTC window: 2025-12-02 18:30:00 → 2025-12-03 18:29:59.999999
+
+===============================
+Processing Board: RCA (5001711445)
+===============================
+✔ Retrieved 1089 logs
+
+===============================
+Processing Board: Maintenance (5001711856)
+===============================
+✔ Retrieved 446 logs
+
+===============================
+Processing Board: Ground Test (5001712049)
+===============================
+✔ Retrieved 337 logs
+
+===============================
+Processing Board: Flight Test (5001712079)
+===============================
+✔ Retrieved 199 logs
+
+===============================
+Processing Board: Handover to Inventory (5001712107)
+===============================
+✔ Retrieved 486 logs
+
+===============================
+Processing Board: Inward QC (5011472939)
+===============================
+✔ Retrieved 3512 logs
+
+===============================
+Processing Board: Inventory Management (2067686760)
+===============================
+Traceback (most recent call last):
+  File "/home/ec2-user/Monday_data/activity/all_boards.py", line 145, in <module>
+    logs = get_activity_logs_paginated(BOARD_ID)
+  File "/home/ec2-user/Monday_data/activity/all_boards.py", line 90, in get_activity_logs_paginated
+    resp = requests.post(ENDPOINT, headers=HEADERS, json={"query": query})
+  File "/usr/local/lib/python3.9/site-packages/requests/api.py", line 119, in post
+    return request('post', url, data=data, json=json, **kwargs)
+  File "/usr/local/lib/python3.9/site-packages/requests/api.py", line 61, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/usr/local/lib/python3.9/site-packages/requests/sessions.py", line 542, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/usr/local/lib/python3.9/site-packages/requests/sessions.py", line 655, in send
+    r = adapter.send(request, **kwargs)
+  File "/usr/local/lib/python3.9/site-packages/requests/adapters.py", line 439, in send
+    resp = conn.urlopen(
+  File "/usr/local/lib/python3.9/site-packages/urllib3/connectionpool.py", line 699, in urlopen
+    httplib_response = self._make_request(
+  File "/usr/local/lib/python3.9/site-packages/urllib3/connectionpool.py", line 445, in _make_request
+    six.raise_from(e, None)
+  File "<string>", line 3, in raise_from
+  File "/usr/local/lib/python3.9/site-packages/urllib3/connectionpool.py", line 440, in _make_request
+    httplib_response = conn.getresponse()
+  File "/usr/lib64/python3.9/http/client.py", line 1377, in getresponse
+    response.begin()
+  File "/usr/lib64/python3.9/http/client.py", line 320, in begin
+    version, status, reason = self._read_status()
+  File "/usr/lib64/python3.9/http/client.py", line 281, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+  File "/usr/lib64/python3.9/socket.py", line 716, in readinto
+    return self._sock.recv_into(b)
+  File "/usr/lib64/python3.9/ssl.py", line 1275, in recv_into
+    return self.read(nbytes, buffer)
+  File "/usr/lib64/python3.9/ssl.py", line 1133, in read
+    return self._sslobj.read(len, buffer)
+KeyboardInterrupt
+===== Run Started: Thu Dec  4 07:44:00 UTC 2025 =====
+▶ Running: all_boards.py
+
+🔵 Boards to process:
+['RCA', 'Maintenance', 'Ground Test', 'Flight Test', 'Handover to Inventory', 'Inward QC', 'Inventory Management', 'Inventory request', 'Logistic In', 'Discarded Items']
+UTC window: 2025-12-02 18:30:00 → 2025-12-03 18:29:59.999999
+
+===============================
+Processing Board: RCA (5001711445)
+===============================
+✔ Retrieved 1089 logs
+
+===============================
+Processing Board: Maintenance (5001711856)
+===============================
+✔ Retrieved 446 logs
+
+===============================
+Processing Board: Ground Test (5001712049)
+===============================
+Traceback (most recent call last):
+  File "/home/ec2-user/Monday_data/activity/all_boards.py", line 145, in <module>
+    logs = get_activity_logs_paginated(BOARD_ID)
+  File "/home/ec2-user/Monday_data/activity/all_boards.py", line 90, in get_activity_logs_paginated
+    resp = requests.post(ENDPOINT, headers=HEADERS, json={"query": query})
+  File "/usr/local/lib/python3.9/site-packages/requests/api.py", line 119, in post
+    return request('post', url, data=data, json=json, **kwargs)
+  File "/usr/local/lib/python3.9/site-packages/requests/api.py", line 61, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/usr/local/lib/python3.9/site-packages/requests/sessions.py", line 542, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/usr/local/lib/python3.9/site-packages/requests/sessions.py", line 655, in send
+    r = adapter.send(request, **kwargs)
+  File "/usr/local/lib/python3.9/site-packages/requests/adapters.py", line 439, in send
+    resp = conn.urlopen(
+  File "/usr/local/lib/python3.9/site-packages/urllib3/connectionpool.py", line 699, in urlopen
+    httplib_response = self._make_request(
+  File "/usr/local/lib/python3.9/site-packages/urllib3/connectionpool.py", line 445, in _make_request
+    six.raise_from(e, None)
+  File "<string>", line 3, in raise_from
+  File "/usr/local/lib/python3.9/site-packages/urllib3/connectionpool.py", line 440, in _make_request
+    httplib_response = conn.getresponse()
+  File "/usr/lib64/python3.9/http/client.py", line 1377, in getresponse
+    response.begin()
+  File "/usr/lib64/python3.9/http/client.py", line 320, in begin
+    version, status, reason = self._read_status()
+  File "/usr/lib64/python3.9/http/client.py", line 281, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+  File "/usr/lib64/python3.9/socket.py", line 716, in readinto
+    return self._sock.recv_into(b)
+  File "/usr/lib64/python3.9/ssl.py", line 1275, in recv_into
+    return self.read(nbytes, buffer)
+  File "/usr/lib64/python3.9/ssl.py", line 1133, in read
+    return self._sslobj.read(len, buffer)
+KeyboardInterrupt
+===== Run started: Thu Dec  4 08:02:56 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 0 items
+✅ Inserted 0 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 0 old items from MongoDB (RCA)
+📦 Page 1: 0 items
+⚠️ No items found for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 0 items
+⚠️ No items found for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 0 items
+⚠️ No items found for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 0 old items from MongoDB (Flight Test)
+📦 Page 1: 0 items
+⚠️ No items found for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 0 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 0 items
+⚠️ No items found for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 0 old items from MongoDB (Inward QC)
+📦 Page 1: 0 items
+⚠️ No items found for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 0 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 0 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 0 items
+⚠️ No new unique items for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 0 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 0 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 0 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+🎉 All scripts completed successfully!
+===== Run finished: Thu Dec  4 08:04:09 UTC 2025 =====
+
+===== Run started: Thu Dec  4 08:08:18 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 0 items
+✅ Inserted 0 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 0 old items from MongoDB (RCA)
+📦 Page 1: 0 items
+⚠️ No items found for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 0 items
+⚠️ No items found for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 1 items
+✅ Inserted 1 fresh items for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 0 old items from MongoDB (Flight Test)
+📦 Page 1: 0 items
+⚠️ No items found for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 0 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 0 items
+⚠️ No items found for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 0 old items from MongoDB (Inward QC)
+📦 Page 1: 0 items
+⚠️ No items found for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 0 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 0 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 1 items
+⚠️ No new unique items for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 0 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 0 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 0 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+🎉 All scripts completed successfully!
+===== Run finished: Thu Dec  4 08:09:30 UTC 2025 =====
+
+===== Run started: Thu Dec  4 13:00:02 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 0 items
+✅ Inserted 0 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 0 old items from MongoDB (RCA)
+📦 Page 1: 0 items
+⚠️ No items found for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 0 items
+⚠️ No items found for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 0 items
+⚠️ No items found for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 0 old items from MongoDB (Flight Test)
+📦 Page 1: 0 items
+⚠️ No items found for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 0 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 0 items
+⚠️ No items found for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 0 old items from MongoDB (Inward QC)
+📦 Page 1: 0 items
+⚠️ No items found for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 0 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 0 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 0 items
+⚠️ No new unique items for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 0 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 0 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 0 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+🎉 All scripts completed successfully!
+===== Run finished: Thu Dec  4 13:01:22 UTC 2025 =====
+
+===== Run started: Fri Dec  5 13:00:01 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 0 items
+✅ Inserted 0 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 0 old items from MongoDB (RCA)
+📦 Page 1: 2 items
+✅ Inserted 2 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 0 items
+⚠️ No items found for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 3 items
+⚠️ No items found for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 0 old items from MongoDB (Flight Test)
+📦 Page 1: 1 items
+✅ Inserted 1 fresh items for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 0 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 0 items
+⚠️ No items found for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 0 old items from MongoDB (Inward QC)
+📦 Page 1: 0 items
+⚠️ No items found for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 2 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 0 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 3 items
+✅ Inserted 3 items into MongoDB for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 1 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 0 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 0 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+🎉 All scripts completed successfully!
+===== Run finished: Fri Dec  5 13:01:20 UTC 2025 =====
+
+===== Run started: Sat Dec  6 13:00:01 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 500 items
+📦 Page 2: 500 items
+📦 Page 3: 500 items
+📦 Page 4: 252 items
+✅ Inserted 1752 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 0 old items from MongoDB (RCA)
+📦 Page 1: 2 items
+✅ Inserted 2 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 0 items
+⚠️ No items found for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 3 items
+⚠️ No items found for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 1 old items from MongoDB (Flight Test)
+📦 Page 1: 1 items
+✅ Inserted 1 fresh items for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 0 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 0 items
+⚠️ No items found for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 0 old items from MongoDB (Inward QC)
+📦 Page 1: 0 items
+⚠️ No items found for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 2 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 0 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 3 items
+⚠️ No new unique items for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 1 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 0 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 0 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+🎉 All scripts completed successfully!
+===== Run finished: Sat Dec  6 13:01:47 UTC 2025 =====
+
+===== Run started: Sun Dec  7 13:00:02 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 500 items
+📦 Page 2: 500 items
+📦 Page 3: 500 items
+📦 Page 4: 252 items
+✅ Inserted 1752 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 0 old items from MongoDB (RCA)
+📦 Page 1: 2 items
+✅ Inserted 2 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 0 items
+⚠️ No items found for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 3 items
+⚠️ No items found for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 1 old items from MongoDB (Flight Test)
+📦 Page 1: 1 items
+✅ Inserted 1 fresh items for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 0 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 0 items
+⚠️ No items found for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 0 old items from MongoDB (Inward QC)
+📦 Page 1: 0 items
+⚠️ No items found for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 2 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 0 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 3 items
+⚠️ No new unique items for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 1 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 0 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 0 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+🎉 All scripts completed successfully!
+===== Run finished: Sun Dec  7 13:01:44 UTC 2025 =====
+
+===== Run started: Mon Dec  8 13:00:01 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 500 items
+📦 Page 2: 500 items
+📦 Page 3: 500 items
+📦 Page 4: 252 items
+✅ Inserted 1752 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 0 old items from MongoDB (RCA)
+📦 Page 1: 2 items
+✅ Inserted 2 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 0 items
+⚠️ No items found for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 3 items
+⚠️ No items found for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 1 old items from MongoDB (Flight Test)
+📦 Page 1: 1 items
+✅ Inserted 1 fresh items for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 0 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 0 items
+⚠️ No items found for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 0 old items from MongoDB (Inward QC)
+📦 Page 1: 0 items
+⚠️ No items found for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 2 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 0 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 3 items
+⚠️ No new unique items for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 1 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 0 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 0 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+🎉 All scripts completed successfully!
+===== Run finished: Mon Dec  8 13:01:49 UTC 2025 =====
+
+===== Run started: Tue Dec  9 13:00:01 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 500 items
+📦 Page 2: 500 items
+📦 Page 3: 500 items
+📦 Page 4: 500 items
+📦 Page 5: 76 items
+✅ Inserted 2076 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 0 old items from MongoDB (RCA)
+📦 Page 1: 15 items
+✅ Inserted 15 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 0 items
+⚠️ No items found for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 3 items
+⚠️ No items found for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 1 old items from MongoDB (Flight Test)
+📦 Page 1: 2 items
+⚠️ No items found for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 0 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 1 items
+✅ Inserted 1 fresh items for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 0 old items from MongoDB (Inward QC)
+📦 Page 1: 254 items
+✅ Inserted 254 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 15 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 0 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 3 items
+⚠️ No new unique items for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 2 items
+✅ Inserted 2 items into MongoDB for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 254 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 1 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+🎉 All scripts completed successfully!
+===== Run finished: Tue Dec  9 13:02:13 UTC 2025 =====
+
+===== Run started: Wed Dec 10 13:00:01 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 500 items
+📦 Page 2: 500 items
+📦 Page 3: 500 items
+📦 Page 4: 500 items
+📦 Page 5: 76 items
+✅ Inserted 2076 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 0 old items from MongoDB (RCA)
+📦 Page 1: 15 items
+✅ Inserted 14 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 1 items
+✅ Inserted 1 fresh items for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 3 items
+⚠️ No items found for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 0 old items from MongoDB (Flight Test)
+📦 Page 1: 3 items
+✅ Inserted 1 fresh items for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 1 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 1 items
+✅ Inserted 1 fresh items for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 0 old items from MongoDB (Inward QC)
+📦 Page 1: 263 items
+✅ Inserted 263 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 15 items
+✅ Inserted 1 items into MongoDB for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 1 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 3 items
+⚠️ No new unique items for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 3 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 263 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 1 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+🎉 All scripts completed successfully!
+===== Run finished: Wed Dec 10 13:02:01 UTC 2025 =====
+
+===== Run started: Thu Dec 11 13:00:01 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 500 items
+📦 Page 2: 500 items
+📦 Page 3: 500 items
+📦 Page 4: 500 items
+📦 Page 5: 76 items
+✅ Inserted 2076 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 0 old items from MongoDB (RCA)
+📦 Page 1: 15 items
+✅ Inserted 14 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 1 items
+✅ Inserted 1 fresh items for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 3 items
+⚠️ No items found for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 0 old items from MongoDB (Flight Test)
+📦 Page 1: 4 items
+⚠️ No items found for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 1 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 3 items
+✅ Inserted 3 fresh items for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 0 old items from MongoDB (Inward QC)
+📦 Page 1: 263 items
+✅ Inserted 263 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 15 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 1 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 3 items
+⚠️ No new unique items for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 4 items
+✅ Inserted 2 items into MongoDB for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 263 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 3 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+🎉 All scripts completed successfully!
+===== Run finished: Thu Dec 11 13:02:00 UTC 2025 =====
+
+===== Run started: Fri Dec 12 13:00:02 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 500 items
+📦 Page 2: 500 items
+📦 Page 3: 500 items
+📦 Page 4: 500 items
+📦 Page 5: 83 items
+✅ Inserted 2083 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 0 old items from MongoDB (RCA)
+📦 Page 1: 18 items
+✅ Inserted 15 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 3 items
+✅ Inserted 3 fresh items for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 3 items
+⚠️ No items found for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 0 old items from MongoDB (Flight Test)
+📦 Page 1: 4 items
+⚠️ No items found for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 3 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 3 items
+✅ Inserted 3 fresh items for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 0 old items from MongoDB (Inward QC)
+📦 Page 1: 283 items
+✅ Inserted 283 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 18 items
+✅ Inserted 2 items into MongoDB for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 3 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 3 items
+⚠️ No new unique items for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 4 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 283 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 3 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+🎉 All scripts completed successfully!
+===== Run finished: Fri Dec 12 13:01:56 UTC 2025 =====
+
+===== Run started: Sat Dec 13 13:00:01 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 500 items
+📦 Page 2: 500 items
+📦 Page 3: 500 items
+📦 Page 4: 500 items
+📦 Page 5: 83 items
+✅ Inserted 2083 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 0 old items from MongoDB (RCA)
+📦 Page 1: 18 items
+✅ Inserted 14 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 4 items
+✅ Inserted 4 fresh items for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 3 items
+⚠️ No items found for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 0 old items from MongoDB (Flight Test)
+📦 Page 1: 4 items
+⚠️ No items found for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 3 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 3 items
+✅ Inserted 3 fresh items for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 0 old items from MongoDB (Inward QC)
+📦 Page 1: 283 items
+✅ Inserted 283 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 18 items
+✅ Inserted 1 items into MongoDB for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 4 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 3 items
+⚠️ No new unique items for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 4 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 283 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 3 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+🎉 All scripts completed successfully!
+===== Run finished: Sat Dec 13 13:01:57 UTC 2025 =====
+
+===== Run started: Sun Dec 14 13:00:01 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 500 items
+📦 Page 2: 500 items
+📦 Page 3: 500 items
+📦 Page 4: 500 items
+📦 Page 5: 83 items
+✅ Inserted 2083 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 0 old items from MongoDB (RCA)
+📦 Page 1: 18 items
+✅ Inserted 14 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 4 items
+✅ Inserted 4 fresh items for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 3 items
+⚠️ No items found for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 0 old items from MongoDB (Flight Test)
+📦 Page 1: 4 items
+⚠️ No items found for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 3 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 3 items
+✅ Inserted 3 fresh items for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 0 old items from MongoDB (Inward QC)
+📦 Page 1: 283 items
+✅ Inserted 283 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 18 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 4 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 3 items
+⚠️ No new unique items for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 4 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 283 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 3 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+🎉 All scripts completed successfully!
+===== Run finished: Sun Dec 14 13:02:01 UTC 2025 =====
+
+===== Run started: Mon Dec 15 13:00:01 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 500 items
+📦 Page 2: 500 items
+📦 Page 3: 500 items
+📦 Page 4: 500 items
+📦 Page 5: 86 items
+✅ Inserted 2086 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 14 old items from MongoDB (RCA)
+📦 Page 1: 18 items
+✅ Inserted 14 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 4 items
+⚠️ No items found for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 3 items
+⚠️ No items found for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 0 old items from MongoDB (Flight Test)
+📦 Page 1: 4 items
+⚠️ No items found for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 3 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 41 items
+⚠️ No items found for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 292 old items from MongoDB (Inward QC)
+📦 Page 1: 293 items
+✅ Inserted 256 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 18 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 4 items
+✅ Inserted 4 items into MongoDB for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 3 items
+⚠️ No new unique items for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 4 items
+✅ Inserted 3 items into MongoDB for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 293 items
+✅ Inserted 37 items into MongoDB for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 41 items
+✅ Inserted 41 items into MongoDB for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+🎉 All scripts completed successfully!
+===== Run finished: Mon Dec 15 13:02:02 UTC 2025 =====
+
+===== Run started: Tue Dec 16 13:00:01 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 500 items
+📦 Page 2: 500 items
+📦 Page 3: 500 items
+📦 Page 4: 500 items
+📦 Page 5: 86 items
+✅ Inserted 2086 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 14 old items from MongoDB (RCA)
+📦 Page 1: 18 items
+✅ Inserted 14 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 4 items
+⚠️ No items found for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 3 items
+⚠️ No items found for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 0 old items from MongoDB (Flight Test)
+📦 Page 1: 4 items
+⚠️ No items found for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 0 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 41 items
+⚠️ No items found for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 256 old items from MongoDB (Inward QC)
+📦 Page 1: 293 items
+✅ Inserted 256 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 18 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 4 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 3 items
+⚠️ No new unique items for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 4 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 293 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 41 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+▶ Running: daily_status_snapshot.py
+2025-12-16 13:01:59,940 | INFO | 🚀 Snapshot running for yesterday: 2025-12-15 (Inventory date filter = 15-12-2025)
+2025-12-16 13:02:00,001 | INFO | 📌 Found 2086 inventory rows for yesterday
+2025-12-16 13:02:02,808 | INFO | ✅ Inserted 2086 snapshot rows
+2025-12-16 13:02:02,809 | INFO | 🎉 Snapshot complete!
+✅ SUCCESS: daily_status_snapshot.py
+🎉 All scripts completed successfully!
+===== Run finished: Tue Dec 16 13:02:03 UTC 2025 =====
+
+===== Run started: Wed Dec 17 13:00:01 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 500 items
+📦 Page 2: 500 items
+📦 Page 3: 500 items
+📦 Page 4: 500 items
+📦 Page 5: 86 items
+✅ Inserted 2086 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 14 old items from MongoDB (RCA)
+📦 Page 1: 18 items
+✅ Inserted 14 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 4 items
+⚠️ No items found for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 9 items
+✅ Inserted 3 fresh items for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 0 old items from MongoDB (Flight Test)
+📦 Page 1: 7 items
+✅ Inserted 1 fresh items for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 0 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 43 items
+⚠️ No items found for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 256 old items from MongoDB (Inward QC)
+📦 Page 1: 293 items
+✅ Inserted 256 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 18 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 4 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 9 items
+✅ Inserted 3 items into MongoDB for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 7 items
+✅ Inserted 2 items into MongoDB for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 293 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 43 items
+✅ Inserted 2 items into MongoDB for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+▶ Running: daily_status_snapshot.py
+2025-12-17 13:02:03,144 | INFO | 🚀 Snapshot running for yesterday: 2025-12-16 (Inventory date filter = 16-12-2025)
+2025-12-17 13:02:03,208 | INFO | 📌 Found 2086 inventory rows for yesterday
+2025-12-17 13:02:06,287 | INFO | ✅ Inserted 2086 snapshot rows
+2025-12-17 13:02:06,287 | INFO | 🎉 Snapshot complete!
+✅ SUCCESS: daily_status_snapshot.py
+🎉 All scripts completed successfully!
+===== Run finished: Wed Dec 17 13:02:06 UTC 2025 =====
+
+===== Run started: Thu Dec 18 13:00:01 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 500 items
+📦 Page 2: 500 items
+📦 Page 3: 500 items
+📦 Page 4: 500 items
+📦 Page 5: 86 items
+✅ Inserted 2086 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 14 old items from MongoDB (RCA)
+📦 Page 1: 18 items
+✅ Inserted 14 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 4 items
+⚠️ No items found for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 3 old items from MongoDB (Ground Test)
+📦 Page 1: 17 items
+✅ Inserted 8 fresh items for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 1 old items from MongoDB (Flight Test)
+📦 Page 1: 10 items
+✅ Inserted 4 fresh items for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 0 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 45 items
+✅ Inserted 2 fresh items for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 256 old items from MongoDB (Inward QC)
+📦 Page 1: 293 items
+✅ Inserted 256 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 18 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 4 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 17 items
+✅ Inserted 3 items into MongoDB for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 10 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 293 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 45 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+▶ Running: daily_status_snapshot.py
+2025-12-18 13:02:07,120 | INFO | 🚀 Snapshot running for yesterday: 2025-12-17 (Inventory date filter = 17-12-2025)
+2025-12-18 13:02:07,187 | INFO | 📌 Found 2086 inventory rows for yesterday
+2025-12-18 13:02:10,190 | INFO | ✅ Inserted 2086 snapshot rows
+2025-12-18 13:02:10,190 | INFO | 🎉 Snapshot complete!
+✅ SUCCESS: daily_status_snapshot.py
+🎉 All scripts completed successfully!
+===== Run finished: Thu Dec 18 13:02:10 UTC 2025 =====
+
+===== Run started: Fri Dec 19 13:00:01 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 500 items
+📦 Page 2: 500 items
+📦 Page 3: 500 items
+📦 Page 4: 500 items
+📦 Page 5: 88 items
+✅ Inserted 2088 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 14 old items from MongoDB (RCA)
+📦 Page 1: 19 items
+✅ Inserted 15 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 4 items
+⚠️ No items found for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 8 old items from MongoDB (Ground Test)
+📦 Page 1: 16 items
+✅ Inserted 7 fresh items for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 4 old items from MongoDB (Flight Test)
+📦 Page 1: 10 items
+✅ Inserted 4 fresh items for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 2 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 48 items
+✅ Inserted 5 fresh items for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 256 old items from MongoDB (Inward QC)
+📦 Page 1: 38 items
+✅ Inserted 1 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 19 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 4 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 16 items
+⚠️ No new unique items for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 10 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 38 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 48 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+▶ Running: daily_status_snapshot.py
+Traceback (most recent call last):
+  File "/home/ec2-user/Monday_data/daily_status_snapshot.py", line 170, in <module>
+    main()
+  File "/home/ec2-user/Monday_data/daily_status_snapshot.py", line 72, in main
+    log.info(f"🚀 Snapshot running for yesterday: {snapshot_date} (Inventory date filter = {yesterday_ddmmyyyy})")
+NameError: name 'yesterday_ddmmyyyy' is not defined
+❌ FAILED: daily_status_snapshot.py
+❌ Some scripts failed: daily_status_snapshot.py
+===== Run finished: Fri Dec 19 13:02:02 UTC 2025 =====
+
+===== Run started: Sat Dec 20 13:00:01 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 500 items
+📦 Page 2: 500 items
+📦 Page 3: 500 items
+📦 Page 4: 500 items
+📦 Page 5: 22 items
+✅ Inserted 2022 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 15 old items from MongoDB (RCA)
+📦 Page 1: 19 items
+✅ Inserted 15 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 4 items
+⚠️ No items found for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 7 old items from MongoDB (Ground Test)
+📦 Page 1: 16 items
+✅ Inserted 6 fresh items for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 4 old items from MongoDB (Flight Test)
+📦 Page 1: 11 items
+✅ Inserted 5 fresh items for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 5 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 48 items
+✅ Inserted 5 fresh items for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 1 old items from MongoDB (Inward QC)
+📦 Page 1: 38 items
+✅ Inserted 1 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 19 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 4 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 16 items
+✅ Inserted 1 items into MongoDB for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 11 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 38 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 48 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+▶ Running: daily_status_snapshot.py
+2025-12-20 13:01:52,913 | INFO | 🚀 Snapshot running for today: 2025-12-20 (Inventory date filter = 20-12-2025)
+2025-12-20 13:01:52,983 | INFO | 📌 Found 2022 inventory rows for today
+2025-12-20 13:01:55,854 | INFO | ✅ Inserted 2022 snapshot rows
+2025-12-20 13:01:55,854 | INFO | 🎉 Snapshot complete!
+✅ SUCCESS: daily_status_snapshot.py
+🎉 All scripts completed successfully!
+===== Run finished: Sat Dec 20 13:01:55 UTC 2025 =====
+
+===== Run started: Sun Dec 21 13:00:01 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 500 items
+📦 Page 2: 500 items
+📦 Page 3: 500 items
+📦 Page 4: 500 items
+📦 Page 5: 22 items
+✅ Inserted 2022 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 15 old items from MongoDB (RCA)
+📦 Page 1: 19 items
+✅ Inserted 15 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 4 items
+⚠️ No items found for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 6 old items from MongoDB (Ground Test)
+📦 Page 1: 16 items
+✅ Inserted 6 fresh items for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 5 old items from MongoDB (Flight Test)
+📦 Page 1: 11 items
+✅ Inserted 5 fresh items for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 5 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 48 items
+✅ Inserted 5 fresh items for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 1 old items from MongoDB (Inward QC)
+📦 Page 1: 38 items
+✅ Inserted 1 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 19 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 4 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 16 items
+⚠️ No new unique items for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 11 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 38 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 48 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+▶ Running: daily_status_snapshot.py
+2025-12-21 13:01:55,258 | INFO | 🚀 Snapshot running for today: 2025-12-21 (Inventory date filter = 21-12-2025)
+2025-12-21 13:01:55,327 | INFO | 📌 Found 2022 inventory rows for today
+2025-12-21 13:01:57,527 | INFO | ✅ Inserted 2022 snapshot rows
+2025-12-21 13:01:57,527 | INFO | 🎉 Snapshot complete!
+✅ SUCCESS: daily_status_snapshot.py
+🎉 All scripts completed successfully!
+===== Run finished: Sun Dec 21 13:01:57 UTC 2025 =====
+
+===== Run started: Mon Dec 22 13:00:01 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 2 items
+🧹 Deleted 0 old NON-DONE items
+🔄 Inserted 2 refreshed NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 500 items
+📦 Page 2: 500 items
+📦 Page 3: 500 items
+📦 Page 4: 500 items
+📦 Page 5: 18 items
+✅ Inserted 2018 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 15 old items from MongoDB (RCA)
+📦 Page 1: 21 items
+✅ Inserted 17 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 4 items
+⚠️ No items found for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 6 old items from MongoDB (Ground Test)
+📦 Page 1: 17 items
+✅ Inserted 7 fresh items for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 5 old items from MongoDB (Flight Test)
+📦 Page 1: 11 items
+✅ Inserted 5 fresh items for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 5 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 48 items
+✅ Inserted 5 fresh items for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 1 old items from MongoDB (Inward QC)
+📦 Page 1: 39 items
+✅ Inserted 2 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 21 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 4 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 17 items
+⚠️ No new unique items for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 11 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 39 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 48 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+▶ Running: daily_status_snapshot.py
+2025-12-22 13:02:16,726 | INFO | 🚀 Snapshot running for today: 2025-12-22 (Inventory date filter = 22-12-2025)
+2025-12-22 13:02:16,799 | INFO | 📌 Found 2018 inventory rows for today
+2025-12-22 13:02:19,270 | INFO | ✅ Inserted 2018 snapshot rows
+2025-12-22 13:02:19,270 | INFO | 🎉 Snapshot complete!
+✅ SUCCESS: daily_status_snapshot.py
+🎉 All scripts completed successfully!
+===== Run finished: Mon Dec 22 13:02:19 UTC 2025 =====
+
+===== Run started: Tue Dec 23 13:00:01 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 2 items
+🧹 Deleted 2 old NON-DONE items
+🔄 Inserted 2 refreshed NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 500 items
+📦 Page 2: 500 items
+📦 Page 3: 500 items
+📦 Page 4: 500 items
+📦 Page 5: 18 items
+✅ Inserted 2018 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 17 old items from MongoDB (RCA)
+📦 Page 1: 37 items
+✅ Inserted 33 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 4 items
+⚠️ No items found for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 7 old items from MongoDB (Ground Test)
+📦 Page 1: 17 items
+✅ Inserted 3 fresh items for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 5 old items from MongoDB (Flight Test)
+📦 Page 1: 14 items
+✅ Inserted 8 fresh items for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 5 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 48 items
+✅ Inserted 5 fresh items for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 2 old items from MongoDB (Inward QC)
+📦 Page 1: 39 items
+✅ Inserted 2 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 37 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 4 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 17 items
+✅ Inserted 4 items into MongoDB for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 14 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 39 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 48 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+▶ Running: daily_status_snapshot.py
+2025-12-23 13:01:55,712 | INFO | 🚀 Snapshot running for today: 2025-12-23 (Inventory date filter = 23-12-2025)
+2025-12-23 13:01:55,798 | INFO | 📌 Found 2018 inventory rows for today
+2025-12-23 13:01:57,954 | INFO | ✅ Inserted 2018 snapshot rows
+2025-12-23 13:01:57,954 | INFO | 🎉 Snapshot complete!
+✅ SUCCESS: daily_status_snapshot.py
+🎉 All scripts completed successfully!
+===== Run finished: Tue Dec 23 13:01:58 UTC 2025 =====
+
+===== Run started: Wed Dec 24 13:00:01 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 2 items
+🧹 Deleted 2 old NON-DONE items
+🔄 Inserted 2 refreshed NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 500 items
+📦 Page 2: 500 items
+📦 Page 3: 500 items
+📦 Page 4: 500 items
+📦 Page 5: 19 items
+✅ Inserted 2019 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 33 old items from MongoDB (RCA)
+📦 Page 1: 37 items
+✅ Inserted 33 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 4 items
+⚠️ No items found for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 3 old items from MongoDB (Ground Test)
+📦 Page 1: 17 items
+✅ Inserted 3 fresh items for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 8 old items from MongoDB (Flight Test)
+📦 Page 1: 14 items
+✅ Inserted 8 fresh items for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 5 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 48 items
+✅ Inserted 5 fresh items for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 2 old items from MongoDB (Inward QC)
+📦 Page 1: 39 items
+✅ Inserted 2 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 37 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 4 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 17 items
+⚠️ No new unique items for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 14 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 39 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 48 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+▶ Running: daily_status_snapshot.py
+2025-12-24 13:01:59,770 | INFO | 🚀 Snapshot running for today: 2025-12-24 (Inventory date filter = 24-12-2025)
+2025-12-24 13:01:59,844 | INFO | 📌 Found 2019 inventory rows for today
+2025-12-24 13:02:02,270 | INFO | ✅ Inserted 2019 snapshot rows
+2025-12-24 13:02:02,270 | INFO | 🎉 Snapshot complete!
+✅ SUCCESS: daily_status_snapshot.py
+🎉 All scripts completed successfully!
+===== Run finished: Wed Dec 24 13:02:02 UTC 2025 =====
+
+===== Run started: Thu Dec 25 13:00:02 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 2 items
+🧹 Deleted 2 old NON-DONE items
+🔄 Inserted 2 refreshed NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 500 items
+📦 Page 2: 500 items
+📦 Page 3: 500 items
+📦 Page 4: 500 items
+📦 Page 5: 19 items
+✅ Inserted 2019 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 33 old items from MongoDB (RCA)
+📦 Page 1: 37 items
+✅ Inserted 32 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 4 items
+⚠️ No items found for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 3 old items from MongoDB (Ground Test)
+📦 Page 1: 16 items
+✅ Inserted 2 fresh items for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 8 old items from MongoDB (Flight Test)
+📦 Page 1: 14 items
+✅ Inserted 6 fresh items for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 5 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 57 items
+✅ Inserted 7 fresh items for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 2 old items from MongoDB (Inward QC)
+📦 Page 1: 179 items
+✅ Inserted 135 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 37 items
+✅ Inserted 1 items into MongoDB for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 4 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 16 items
+⚠️ No new unique items for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 14 items
+✅ Inserted 2 items into MongoDB for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 179 items
+✅ Inserted 7 items into MongoDB for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 57 items
+✅ Inserted 7 items into MongoDB for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+▶ Running: daily_status_snapshot.py
+2025-12-25 13:01:57,970 | INFO | 🚀 Snapshot running for today: 2025-12-25 (Inventory date filter = 25-12-2025)
+2025-12-25 13:01:58,044 | INFO | 📌 Found 2019 inventory rows for today
+2025-12-25 13:02:00,533 | INFO | ✅ Inserted 2019 snapshot rows
+2025-12-25 13:02:00,533 | INFO | 🎉 Snapshot complete!
+✅ SUCCESS: daily_status_snapshot.py
+🎉 All scripts completed successfully!
+===== Run finished: Thu Dec 25 13:02:01 UTC 2025 =====
+
+===== Run started: Fri Dec 26 13:00:01 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 3 items
+🧹 Deleted 2 old NON-DONE items
+🔄 Inserted 3 refreshed NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 500 items
+📦 Page 2: 500 items
+📦 Page 3: 500 items
+📦 Page 4: 500 items
+📦 Page 5: 19 items
+✅ Inserted 2019 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 32 old items from MongoDB (RCA)
+📦 Page 1: 55 items
+✅ Inserted 35 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 4 items
+⚠️ No items found for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 2 old items from MongoDB (Ground Test)
+📦 Page 1: 16 items
+✅ Inserted 2 fresh items for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 6 old items from MongoDB (Flight Test)
+📦 Page 1: 19 items
+✅ Inserted 11 fresh items for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 7 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 57 items
+✅ Inserted 7 fresh items for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 135 old items from MongoDB (Inward QC)
+📦 Page 1: 82 items
+✅ Inserted 14 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 55 items
+✅ Inserted 15 items into MongoDB for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 4 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 16 items
+⚠️ No new unique items for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 19 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 82 items
+✅ Inserted 24 items into MongoDB for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 57 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+▶ Running: daily_status_snapshot.py
+2025-12-26 13:01:59,448 | INFO | 🚀 Snapshot running for today: 2025-12-26 (Inventory date filter = 26-12-2025)
+2025-12-26 13:01:59,525 | INFO | 📌 Found 2019 inventory rows for today
+2025-12-26 13:02:01,972 | INFO | ✅ Inserted 2019 snapshot rows
+2025-12-26 13:02:01,972 | INFO | 🎉 Snapshot complete!
+✅ SUCCESS: daily_status_snapshot.py
+🎉 All scripts completed successfully!
+===== Run finished: Fri Dec 26 13:02:02 UTC 2025 =====
+
+===== Run started: Mon Dec 29 13:00:01 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 3 items
+🧹 Deleted 3 old NON-DONE items
+🔄 Inserted 1 refreshed NON-DONE items
+📸 Added 2 NEW Done snapshot records
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 500 items
+📦 Page 2: 500 items
+📦 Page 3: 500 items
+📦 Page 4: 500 items
+📦 Page 5: 21 items
+✅ Inserted 2021 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 35 old items from MongoDB (RCA)
+📦 Page 1: 55 items
+✅ Inserted 35 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 4 items
+⚠️ No items found for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 2 old items from MongoDB (Ground Test)
+📦 Page 1: 16 items
+⚠️ No items found for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 11 old items from MongoDB (Flight Test)
+📦 Page 1: 21 items
+✅ Inserted 13 fresh items for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 7 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 57 items
+✅ Inserted 7 fresh items for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 14 old items from MongoDB (Inward QC)
+📦 Page 1: 82 items
+✅ Inserted 14 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 55 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+📦 Page 1: 4 items
+⚠️ No new unique items for Maintenance
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 16 items
+✅ Inserted 2 items into MongoDB for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 21 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 82 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 57 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+▶ Running: daily_status_snapshot.py
+2025-12-29 13:01:58,769 | INFO | 🚀 Snapshot running for today: 2025-12-29 (Inventory date filter = 29-12-2025)
+2025-12-29 13:01:58,862 | INFO | 📌 Found 2021 inventory rows for today
+2025-12-29 13:02:01,158 | INFO | ✅ Inserted 2021 snapshot rows
+2025-12-29 13:02:01,158 | INFO | 🎉 Snapshot complete!
+✅ SUCCESS: daily_status_snapshot.py
+🎉 All scripts completed successfully!
+===== Run finished: Mon Dec 29 13:02:01 UTC 2025 =====
+
+===== Run started: Tue Dec 30 13:00:01 UTC 2025 =====
+▶ Running: discarded.py
+🧹 Removing OLD discarded items...
+✔ Old data cleared.
+
+
+🚀 Fetching items from board: Discarded ITEMS
+📦 Page 1: 0 items
+
+⚠️ No items found in Discarded ITEMS board
+
+🎉 Discard refresh completed successfully!
+✅ SUCCESS: discarded.py
+▶ Running: inventory_in_out.py
+
+🚀 Processing Board: Logistic In
+📦 Page 1: 0 items
+🧹 Deleted 0 old NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Logistic In
+
+🚀 Processing Board: Inventory Request
+📦 Page 1: 3 items
+🧹 Deleted 1 old NON-DONE items
+🔄 Inserted 1 refreshed NON-DONE items
+⛔ No NEW Request IDs found in Done group
+✅ Completed Board: Inventory Request
+
+🎉 All boards processed successfully!
+✅ SUCCESS: inventory_in_out.py
+▶ Running: inventory_mang.py
+
+🔄 Refreshing Board: Inventory Management
+📦 Page 1: 500 items
+📦 Page 2: 500 items
+📦 Page 3: 500 items
+📦 Page 4: 500 items
+📦 Page 5: 21 items
+✅ Inserted 2021 new items for Inventory Management
+
+🎉 Refresh completed successfully!
+✅ SUCCESS: inventory_mang.py
+▶ Running: under_qc.py
+
+🚀 Processing Board: RCA
+🧹 Cleaned 35 old items from MongoDB (RCA)
+📦 Page 1: 55 items
+✅ Inserted 35 fresh items for RCA
+
+🚀 Processing Board: Maintenance
+🧹 Cleaned 0 old items from MongoDB (Maintenance)
+📦 Page 1: 4 items
+⚠️ No items found for Maintenance
+
+🚀 Processing Board: Ground Test
+🧹 Cleaned 0 old items from MongoDB (Ground Test)
+📦 Page 1: 19 items
+✅ Inserted 3 fresh items for Ground Test
+
+🚀 Processing Board: Flight Test
+🧹 Cleaned 13 old items from MongoDB (Flight Test)
+📦 Page 1: 21 items
+✅ Inserted 13 fresh items for Flight Test
+
+🚀 Processing Board: Handover to Inventory
+🧹 Cleaned 7 old items from MongoDB (Handover to Inventory)
+📦 Page 1: 57 items
+✅ Inserted 7 fresh items for Handover to Inventory
+
+🚀 Processing Board: Inward QC
+🧹 Cleaned 14 old items from MongoDB (Inward QC)
+📦 Page 1: 82 items
+✅ Inserted 14 fresh items for Inward QC
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc.py
+▶ Running: under_qc_done.py
+
+🚀 Processing Board: RCA
+📦 Page 1: 55 items
+⚠️ No new unique items for RCA
+
+🚀 Processing Board: Maintenance
+⚠️ Error on board 5001711856: HTTP 500: {"errors":[{"message":"internal server error","extensions":{"code":"INTERNAL_SERVER_ERROR"}}]}
+
+🚀 Processing Board: Ground Test
+📦 Page 1: 19 items
+⚠️ No new unique items for Ground Test
+
+🚀 Processing Board: Flight Test
+📦 Page 1: 21 items
+⚠️ No new unique items for Flight Test
+
+🚀 Processing Board: Inward QC
+📦 Page 1: 82 items
+⚠️ No new unique items for Inward QC
+
+🚀 Processing Board: Handover to Inventory
+📦 Page 1: 57 items
+⚠️ No new unique items for Handover to Inventory
+
+🎉 All boards processed successfully!
+✅ SUCCESS: under_qc_done.py
+▶ Running: daily_status_snapshot.py
+2025-12-30 13:02:12,878 | INFO | 🚀 Snapshot running for today: 2025-12-30 (Inventory date filter = 30-12-2025)
+2025-12-30 13:02:12,965 | INFO | 📌 Found 2021 inventory rows for today
+2025-12-30 13:02:16,118 | INFO | ✅ Inserted 2021 snapshot rows
+2025-12-30 13:02:16,118 | INFO | 🎉 Snapshot complete!
+✅ SUCCESS: daily_status_snapshot.py
+🎉 All scripts completed successfully!
+===== Run finished: Tue Dec 30 13:02:16 UTC 2025 =====
+
